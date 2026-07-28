@@ -207,3 +207,4 @@ task-manager-api/
 ├── package.json
 └── README.md
 ```
+<!-- CI/CD configurado y probado -->
